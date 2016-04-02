@@ -1,1 +1,0 @@
-> npm install node-sass --registry=https://registry.npm.taobao.org --sass-binary-site=http://7xriod.dl1.z0.glb.clouddn.com/node-sass-binaries/
