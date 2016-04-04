@@ -4,3 +4,4 @@
 
 #### [命令行](https://github.com/keelii/wo/wiki/Command-Line-Interface)
 
+#### [配置参数](https://github.com/keelii/wo/wiki/Configuration)
